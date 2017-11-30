@@ -17,5 +17,5 @@ User can delete a row by selecting it and pressing "Delete course" -button, user
 
 ----------------------------------------------------------------------------------------------------------------------
 
-![First page](https://github.com/Ausgi/Java_PlannerTool/blob/master/img/First_page.PNG)
+![First page]( Java_PlannerTool/img/Main.PNG )
 
