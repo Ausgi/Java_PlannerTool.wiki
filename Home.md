@@ -16,4 +16,3 @@ User can edit given information by selecting a row and pressing "Edit course" -b
 User can delete a row by selecting it and pressing "Delete course" -button, user gets confirmation for this.
 
 
-![First page](C:\Users\augus\Desktop)
