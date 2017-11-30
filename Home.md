@@ -27,7 +27,7 @@ User can delete a row by selecting it and pressing "Delete course" -button, user
 
 ----------------------------------------------------------------------------------------------------------------------
 
-2. Confirm dialog for deleting course
+2. Confirm dialog for deleting selected course
 
 ![Delete course](https://github.com/Ausgi/Java_PlannerTool/blob/master/img/Delete.PNG)
 
