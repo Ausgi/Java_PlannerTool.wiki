@@ -14,5 +14,7 @@ At first, the application shows all current courses that are in database.
 User can add new course by pressing "Add" -button. 
 User can edit given information by selecting a row and pressing "Edit course" -button.
 User can delete a row by selecting it and pressing "Delete course" -button, user gets confirmation for this.
+----------------------------------------------------------------------------------------------------------------------
+
 ![First page](https://github.com/Ausgi/Java_PlannerTool/blob/master/img/First_page.PNG)
 
